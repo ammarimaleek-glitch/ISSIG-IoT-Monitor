@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1083176072618",
+    "firebase_url": "https://iot-monitoring-23c0a-default-rtdb.firebaseio.com",
+    "project_id": "iot-monitoring-23c0a",
+    "storage_bucket": "iot-monitoring-23c0a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1083176072618:android:c3374d61ab6454d783e7d3",
+        "android_client_info": {
+          "package_name": "com.example.iot_monitor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHHm5QaaZj7A8kK4qjvb1whA_g3C3Kky0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
